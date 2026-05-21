@@ -15,7 +15,9 @@ public enum ErrorCode {
 	POST_NOT_FOUND(HttpStatus.NOT_FOUND, "게시글을 찾을 수 없습니다" ),
 	POST_ALREADY_EXISTS(HttpStatus.CONFLICT, "이미 존재하는 게시글입니다."),
 
-	USER_ALREADY_EXISTS(HttpStatus.CONFLICT, "이미 가입되어있는 회원입니다");
+	USER_ALREADY_EXISTS(HttpStatus.CONFLICT, "이미 가입되어있는 회원입니다"),
+	USER_NOT_FOUND(HttpStatus.NOT_FOUND, "유저를 찾을 수 없습니다"),
+	INVALID_PASSWORD(HttpStatus.UNAUTHORIZED, "비밀번호가 올바르지않습니다");
 
 	private final HttpStatus status;
 	private final String message;
