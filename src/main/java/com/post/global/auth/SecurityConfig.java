@@ -27,7 +27,7 @@ public class SecurityConfig {
 			.httpBasic(AbstractHttpConfigurer::disable)
 			.sessionManagement(session -> session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
 			.authorizeHttpRequests((auth) -> auth
-				.requestMatchers("/login", "/signup").permitAll()  // permitAll : 어떤 사용자도 접근 가능
+				.requestMatchers("/api/users/login", "/api/users/signup").permitAll()  // permitAll : 어떤 사용자도 접근 가능
 				.anyRequest().authenticated())//다른 요청은 인증 필요
 			.build();
 	}
